@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi 👋
 
-<!--
-**DFColumbus/DFColumbus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **DFColumbus** — I run a couple of small editorial publications.
 
-Here are some ideas to get you started:
+#### Current projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔬 **[Patentlyze](https://patentlyze.com)** — plain-English breakdowns of every Big Tech patent filed at the USPTO. Apple, Google, Microsoft, Meta, Nvidia, Tesla, OpenAI, Amazon. Every week. No hype. No patentese.
+
+🧩 **[Integration Atlas](https://integrationatlas.com)** — the directory for SaaS-to-SaaS integrations: what connects to what, and how.
+
+---
+
+Both projects are independent and free to read. Find me at the links above.
